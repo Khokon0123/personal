@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Khokon Barua | Software Engineer & CTO</title>
+  <meta name="description" content="Khokon Barua builds apps, AI tools and occasionally drones. CTO of EUNRI, 2nd place at a Princeton hackathon, Computer Science at Ohio Wesleyan." />
+  <meta property="og:title" content="Khokon Barua: I build things that fly." />
+  <meta property="og:description" content="Apps, AI tools and occasionally drones. CTO of EUNRI · Computer Science at Ohio Wesleyan." />
+  <meta property="og:image" content="media/onlyswap-poster.jpg" />
+  <meta name="theme-color" content="#0b0a1f" />
+  <meta name="color-scheme" content="dark" />
+  <style>html,body{background:#0b0a1f;color:#f4f2ff;margin:0}#gl{position:fixed;inset:0;width:100vw;height:100vh;background:#0b0a1f}body:not(.booted) .nav{visibility:hidden}</style>
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&family=Geist+Mono:wght@400;500&family=Instrument+Serif:ital@1&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <canvas id="gl" aria-hidden="true"></canvas>
+  <div id="spark" aria-hidden="true"></div>
+  <div id="overlay"></div>
+  <div id="cursor" aria-hidden="true"></div>
+
+  <header class="nav">
+    <div class="progress"><i id="progress"></i></div>
+    <a class="logo" href="#hero" aria-label="Khokon Barua, back to top"><span class="mark"></span><span>Khokon Barua</span></a>
+    <nav class="links" id="links" aria-label="Sections"></nav>
+    <a class="cta mag" href="#contact">Let's talk</a>
+  </header>
+
+  <main id="main"></main>
+  <noscript><p style="padding:40px;color:#fff">Khokon Barua, Software Engineer & CTO. kbarua@owu.edu</p></noscript>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
