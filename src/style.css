@@ -220,10 +220,10 @@ body.booted #gl { animation: zoomIn 1.8s var(--ease) both; }
 .proc-title { position: absolute; left: var(--pad); top: 13vh; }
 .proc-col { left: var(--pad); top: 31vh; width: min(480px, 38vw); height: 34vh; }
 .digits { position: absolute; left: var(--pad); bottom: 3vh; display: flex; gap: clamp(8px, 2vw, 34px); }
-.digit { position: relative; display: flex; flex-direction: column; align-items: flex-start; }
+.digit { position: relative; display: flex; flex-direction: column; align-items: center; }
 .digit .num { font-weight: 200; font-size: clamp(96px, 15vw, 230px); line-height: 0.82; letter-spacing: -0.06em; color: transparent; -webkit-text-stroke: 1.2px rgba(190, 200, 255, 0.45); transition: color 0.7s var(--ease), -webkit-text-stroke-color 0.7s, text-shadow 0.7s; }
-.digit .refl { position: absolute; left: 0; top: 100%; font-weight: 200; font-size: clamp(96px, 15vw, 230px); line-height: 0.82; letter-spacing: -0.06em; transform: scaleY(-0.45); transform-origin: top; color: transparent; filter: blur(3px); opacity: 0; transition: opacity 0.7s; -webkit-mask-image: linear-gradient(180deg, transparent 30%, #000); mask-image: linear-gradient(180deg, transparent 30%, #000); }
-.digit .cap { margin-top: 10px; color: var(--faint); font-size: 10px; transition: color 0.5s; }
+.digit .refl { position: absolute; left: 50%; top: 100%; font-weight: 200; font-size: clamp(96px, 15vw, 230px); line-height: 0.82; letter-spacing: -0.06em; transform: translateX(-50%) scaleY(-0.45); transform-origin: top; color: transparent; filter: blur(3px); opacity: 0; transition: opacity 0.7s; -webkit-mask-image: linear-gradient(180deg, transparent 30%, #000); mask-image: linear-gradient(180deg, transparent 30%, #000); }
+.digit .cap { margin-top: 10px; text-align: center; white-space: nowrap; color: var(--faint); font-size: 10px; transition: color 0.5s; }
 .digit.on .num { color: var(--gold); -webkit-text-stroke-color: transparent; text-shadow: 0 0 40px rgba(255, 200, 97, 0.45); }
 .digit.on .refl { color: var(--gold); opacity: 0.4; }
 .digit.on .cap { color: var(--gold); }
